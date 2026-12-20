@@ -1,2 +1,2 @@
-pytest
-pdoc
+- **Outillage présent dans le périmètre local** : uniquement `pytest` (tests automatisés) et `pdoc` (génération de documentation API).
+- **Impact sur la validation manuelle** : aucun script ou jeu de preuves dédié aux tests manuels de sauvegarde/export n'est présent dans ce périmètre ; `TM-01` et `TM-03` restent donc à rejouer/vérifier explicitement après synchronisation sur `main`, tandis que `pdoc` ne remplace pas un test d'aller-retour ni un contrôle de fichier invalide.
