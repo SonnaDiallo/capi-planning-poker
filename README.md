@@ -1,8 +1,13 @@
-# capi-planning-poker
+# CAPI Planning Poker
 
-Commande :: python -m src.main
+Application Planning Poker en Python (groupe B3-3), avec séparation entre la logique métier (`src/core/`), la persistance (`src/persistence/`) et les interfaces (`src/ui/console.py`, `src/ui/tk_app.py`).
 
+## Lancement rapide
 
+Depuis la racine du dépôt :
 
-
-Projet CAPI, planning poker en Python.
+```bash
+python -m src.main
+python -m pytest tests
+python -m src.ui.console
+python -m src.ui.tk_app
