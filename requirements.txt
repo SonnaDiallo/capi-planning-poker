@@ -1,4 +1,18 @@
-Outillage présent dans le périmètre local : uniquement pytest (tests automatisés) et pdoc (génération de documentation API).
+# Rétrospective — Planning Poker (CAPI)
 
-Impact sur la validation manuelle : aucun script ou jeu de preuves dédié aux tests manuels de sauvegarde/export n'est présent dans ce périmètre ; TM-01 et TM-03 restent donc à rejouer/vérifier explicitement après synchronisation sur main,
-tandis que pdoc ne remplace pas un test d'aller-retour ni un contrôle de fichier invalide.
+## Suivi de la rétrospective précédente
+- Action précédente : aligner la PR `US-05/06` et vérifier la suite de tests.
+- État : menée — PR `US-05/06` fusionnée sur `main` et `pytest` à 8/8 (7/7 sur les règles). Impact : base saine pour la clôture, mais la vérification locale des E/S (`TM-01`/`TM-03`) n'a pas été couverte par un script dédié.
+
+## Ce qui a bien marché
+- Découpage par User Stories et validation automatisée (`pytest` à 8/8), qui ont sécurisé la logique métier.
+- Fusion propre de la PR `US-05/06` après revue croisée.
+
+## Ce qui a coincé
+- Travail local sur une extraction ZIP sans historique Git complet, avec seulement `pytest` et `pdoc` dans le périmètre (pas de preuve de test manuel pour `TM-01`/`TM-03`).
+- Hésitation sur l'emplacement unique d'`ADR-02` et l'alignement des chiffres entre `README.md`, `AI_LOG.md` et le rapport.
+
+## Action concrète pour la suite
+- **Action** : figer l'emplacement unique d'`ADR-02`, synchroniser `AI_LOG.md` (ChatGPT/Claude, sans Copilot) et rejouer `TM-01` / `TM-03` sur `main`.
+- **Responsable** : Mathys et Yasmine (binôme).
+- **Critère de validation (« fait »)** : un seul emplacement pour `ADR-02`, chiffres cohérents sur tous les supports, et résultat enregistré (ou limite explicitement actée) pour `TM-01` et `TM-03`.
